@@ -1,11 +1,11 @@
-<p align="center"><img src="https://burnament.github.io/public_dashboard/assets/burnament-mark.svg" width="96" alt="Burnament"></p>
+<p align="center"><img src="https://github.com/Burnament.png" width="96" alt="Burnament"></p>
 
 # Burnament
-### An open arena for fire models.
+### An open benchmark for improving fire models.
 
-Burnament brings fire science, artificial intelligence and computer science together to compare how models grow, how well they predict observed fires, and how much complexity, compute and data they need.
+Burnament is an open fire-model benchmark. Its competitive arena produces transparent, reproducible rankings that help researchers measure model capability, compare approaches and track improvements. We bring fire science, artificial intelligence and computer science together to benchmark how models grow, how well they predict observed fires, and how much complexity, compute and data they need.
 
-[Explore the arena](https://burnament.github.io/public_dashboard/) · [Benchmark goals](https://burnament.github.io/administration-/benchmark-goals/) · [Rules](https://burnament.github.io/administration-/tournament-rules/) · [Architecture](https://burnament.github.io/administration-/architecture/)
+[Explore the benchmark](https://burnament.github.io/public_dashboard/) · [Benchmark goals](https://burnament.github.io/administration-/benchmark-goals/) · [Rules](https://burnament.github.io/administration-/tournament-rules/) · [Architecture](https://burnament.github.io/administration-/architecture/)
 
 ## What earns a place on the board?
 
@@ -18,7 +18,7 @@ Burnament brings fire science, artificial intelligence and computer science toge
 | Largest simulated fire | Newly burned area within a shared, fixed simulation horizon |
 | Fastest simulated fire | Equivalent-radius expansion under a shared measurement cadence |
 
-Each competition has its own objective. Results carry provenance, declared resource use and validation evidence so readers can see what was measured and under which conditions.
+Each benchmark competition has its own objective. Rankings are intended to make model improvements measurable across versions and approaches, under the same declared conditions. Results carry provenance, declared resource use and validation evidence so readers can see what was measured and under which conditions.
 
 **The arena is under development.** Current native-model searches are exploratory; they are not accepted tournament rankings. Proposed rules, engine access and historical evaluation gaps are documented openly. Largest and fastest competitions concern simulated behavior under benchmark constraints.
 
